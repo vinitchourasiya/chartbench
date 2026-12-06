@@ -1,0 +1,19 @@
+Model: gemini-3.6-flash
+Overall: 10/11 = 90.9%
+
+By chart_type:
+  bar            6/6 = 100%
+  line           3/3 = 100%
+  pie            1/2 = 50%
+
+By difficulty:
+  easy           6/6 = 100%
+  hard           4/5 = 80%
+
+By qtype:
+  argmax         3/4 = 75%
+  change         1/1 = 100%
+  diff_max_min   1/1 = 100%
+  n_increases    2/2 = 100%
+  second         1/1 = 100%
+  sum2           2/2 = 100%
